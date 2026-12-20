@@ -1,5 +1,4 @@
-<h1 align="center">Aya Ghammad</h1>
-
+<h1 align="center">Hi, I'm Aya Ghammad <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" alt="waving hand"/></h1>
 <p align="center">
   <em>Full-stack developer in the making  · Curious about AI  · Turning ideas into real apps</em>
 </p>
