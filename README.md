@@ -23,7 +23,7 @@
 ## 💻 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,php,laravel,nodejs,nestjs,mysql,c,cpp,arduino,docker,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,angular,php,laravel,nodejs,mysql,c,cpp,docker,git,github&theme=dark" />
 </p>
 
 ---
