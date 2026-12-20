@@ -1,12 +1,12 @@
 <h1 align="center">Aya Ghammad</h1>
 
 <p align="center">
-  <em>Software engineering student · Passionate about computer science & AI · Always learning, always building</em>
+  <em>Full-stack developer in the making  · Curious about AI  · Turning ideas into real apps</em>
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E9A87C&center=true&vCenter=true&width=620&lines=Software+engineering+student+%40+FSTM+Mohammedia+%F0%9F%8E%A7;Passionate+about+computer+science+and+AI+%F0%9F%A4%96;Always+learning%2C+always+building+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E9A87C&center=true&vCenter=true&width=620&lines=Software+engineering+student+%40+FSTM+Mohammedia+%F0%9F%92%BB;Passionate+about+computer+science+and+AI+%F0%9F%A4%96;Always+learning%2C+always+building+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,7 +18,6 @@
 - 🌐 Full-stack developer: web apps, REST APIs, authentication
 - 🤖 Embedded systems enthusiast: ESP32, Arduino, MQTT, RFID
 - 📐 UML modeling and clean software design
-- 🎧 Coding with headphones on, always
 
 ---
 
