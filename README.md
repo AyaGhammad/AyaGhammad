@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E9A87C&center=true&vCenter=true&width=620&lines=Building+clean+web+apps+%F0%9F%8C%87;Tinkering+with+ESP32+%26+IoT+%E2%9A%A1;Engineering+student+%40+FSTM+Mohammedia+%F0%9F%8E%A7" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E9A87C&center=true&vCenter=true&width=620&lines=Software+engineering+student+%40+FSTM+Mohammedia+%F0%9F%8E%A7;Passionate+about+computer+science+and+AI+%F0%9F%A4%96;Always+learning%2C+always+building+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,7 +15,6 @@
 ## 🌇 About me
 
 - 🎓 Second-year engineering student in **ILISI** (Logistics & Information Systems Integration) at **FSTM Mohammedia**
-- 💼 Interned at **Univers Acier**, a Moroccan steel company
 - 🌐 Full-stack developer: web apps, REST APIs, authentication
 - 🤖 Embedded systems enthusiast: ESP32, Arduino, MQTT, RFID
 - 📐 UML modeling and clean software design
@@ -55,6 +54,6 @@
 ## 📫 Let's connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TON-LIEN-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-E9A87C?style=for-the-badge&logo=linkedin&logoColor=0d1117" /></a>
-  <a href="mailto:aya.ghammad18@gmail.com"><img src="https://img.shields.io/badge/Email-E07A5F?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
+  <a href="https://www.linkedin.com/in/aya-ghammad-46520022b"><img src="https://img.shields.io/badge/LinkedIn-E9A87C?style=for-the-badge&logo=linkedin&logoColor=0d1117" /></a>
+  <a href="mailto:aya.ghammad1@gmail.com"><img src="https://img.shields.io/badge/Email-E07A5F?style=for-the-badge&logo=gmail&logoColor=0d1117" /></a>
 </p>
